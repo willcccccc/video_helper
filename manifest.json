@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Video Release Assistant",
+  "version": "1.0",
+  "description": "Video publishing assistant tool",
+  "permissions": ["activeTab", "scripting", "storage", "sidePanel", "contextMenus"],
+  "host_permissions": ["<all_urls>"],
+
+  "side_panel": {
+    "default_path": "index.html"
+  },
+  
+  "action": {
+    "default_icon": {"16": "vite.svg",
+                     "48": "vite.svg",
+                     "128": "vite.svg"}
+                     },
+  
+  "background": {
+    "service_worker": "background.js"  
+  },
+  
+  
+  "web_accessible_resources": [
+    {
+      "resources": ["index.html", "assets/*", "public/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
+    
